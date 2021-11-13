@@ -1,4 +1,6 @@
-# There are lots of different pathways to using BASIC Engine NG.
+There are lots of different pathways to using BASIC Engine NG.
+
+# First Things First
 
 The [BASIC Engine NG](https://basicengine.org/nextgen.html) is a bare metal firmware that runs on Orange Pi Allwinner H3 powered single board computers, as well as [some other](https://github.com/uli/basicengine-wiki/wiki/Compatible-Hardware) similar single board computers and Android TV boxes that contain [compatible](https://github.com/uli/basicengine-wiki/wiki/Compatible-Hardware) hardware. The 2D graphics and sound capabilities of the BASIC Engine NG are roughly comparable to early to mid-1990s personal computers and video game consoles.
 
