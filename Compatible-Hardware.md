@@ -8,6 +8,4 @@ The BASIC Engine runs on Allwinner H3 processors.  These processors are found in
 5. T95Super - Android television box - [Allwinner H3 Android TV Box](https://www.amazon.com/dp/B07L4PMC3S?psc=1&ref=ppx_yo2_dt_b_product_details)
 
 
-
-**A typical Allwinner H3 single board computer. This particular model is an Orange Pi PC Plus.**
 ![A typical Allwinner H3 single board computer. This particular one is an Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/orangepipcplus.jpg)
