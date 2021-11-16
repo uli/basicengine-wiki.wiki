@@ -3,8 +3,10 @@ The BASIC Engine runs on Allwinner H3 processors.  These processors are found in
 
 | Device Name | Description | SoC | RAM | Storage | eMMC/SPI Flash | USB | Power Src | Power Req |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Orange Pi PC](http://www.orangepi.org/orangepipc/) | Single board computer | H3 | 1GB | µSD | - | 3xUSB2, 1xOTG | 4.0/1.7 mm | 2A, 5V |
-| [Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/) | Single board computer | H3 | 1GB | µSD | 8GB | 3xUSB2, 1xOTG | 4.0/1.7 mm | 2A, 5V |
+| [Orange Pi PC](http://www.orangepi.org/orangepipc/) | SBC | H3 | 1GB | µSD | - | 3xUSB2, 1xOTG | 4.0/1.7 mm | 2A, 5V |
+| [Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/) | SBC | H3 | 1GB | µSD | 8GB | 3xUSB2, 1xOTG | 4.0/1.7 mm | 2A, 5V |
+
+SBC - Single Board Computer
 
 1. Orange Pi PC - single board computer - [Orange Pi PC](http://www.orangepi.org/orangepipc/)
 2. Orange Pi PC Plus - single board computer - [Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/)
