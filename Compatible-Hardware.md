@@ -1,6 +1,7 @@
 This section lists the hardware that is compatible with BASIC Engine and any limitations associated with that hardware.
 The BASIC Engine runs on Allwinner H3 processors.  These processors are found in some SBCs, as well as in some Android based smart TV modules.
 
+| Device Name | Description | SoC | RAM | Storage | eMMC/SPI Flash | USB | Power Src | Power Req |
 1. Orange Pi PC - single board computer - [Orange Pi PC](http://www.orangepi.org/orangepipc/)
 2. Orange Pi PC Plus - single board computer - [Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/)
 3. Orange Pi Lite - single board computer - [Orange Pi Lite](http://www.orangepi.org/orangepilite/)
