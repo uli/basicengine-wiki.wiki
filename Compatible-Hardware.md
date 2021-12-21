@@ -1,5 +1,5 @@
 This section lists the hardware that is compatible with BASIC Engine and any limitations associated with that hardware.
-The BASIC Engine runs on Allwinner H3 processors.  These processors are found in some SBCs, as well as in some Android based smart TV modules.
+The BASIC Engine runs on Allwinner H3 processors.  These processors are found in some SBCs, as well as in some Android based smart TV modules. Be aware that different Android based smart TV manufacturers sell different SoCs in the same form factor as Allwinner H3 ones.  It is difficult to tell what SoC you may receive.
 
 | Device Name | Description | SoC | RAM | Storage | eMMC/SPI Flash | USB | Video Out |Power Src | Power Req |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
