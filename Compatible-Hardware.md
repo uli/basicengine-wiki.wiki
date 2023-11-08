@@ -16,6 +16,3 @@ SBC - Single Board Computer
 3. Orange Pi Lite - single board computer - [Orange Pi Lite](http://www.orangepi.org/orangepilite/)
 4. TauonPC-1 - keyboard with integrated single board computer [TauonPC-1 ](https://tauonelectronics.com/)
 5. T95Super - Android television box - [Allwinner H3 Android TV Box](https://www.amazon.com/dp/B07L4PMC3S?psc=1&ref=ppx_yo2_dt_b_product_details)
-
-
-![A typical Allwinner H3 single board computer. This particular one is an Orange Pi PC Plus](http://www.orangepi.org/orangepipcplus/orangepipcplus.jpg)
