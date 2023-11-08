@@ -2,9 +2,7 @@
 ## What is BASIC Engine RX
 [**BASIC Engine RX**](https://basicengine.org) is a firmware for very low-cost single-board computers with great 2D color graphics and sound capabilities similar to **early to mid-1990s** computers and video game consoles. It can be used on **widely available and [Orange Pi](http://www.orangepi.org) single-board computers** (as well as most other devices built around an Allwinner H3 or H2+ chip) and runs from an SD card.
 
-The **RX platform** has a ton of new and improved features compared to both the *BASIC Engine NG* and the *classic BASIC Engine*.
-
-To make it easier to spot the differences they're marked in **bold** and *italic*, respectively.
+The **RX platform** has a ton of new and improved features compared to both the *BASIC Engine NG* and the *classic BASIC Engine*. To make it easier to spot the differences they're marked in **bold** and *italic*, respectively.
 
 ## Features
 
