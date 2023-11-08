@@ -38,7 +38,7 @@ Site: [https://libre.computer](https://libre.computer)
 
 |Model Name|Tested|
 |---|:---:|
-|[ALL-H3-CC (Tritium H3/H5)](https://libre.computer/products/all-h3-cc/)*|:orange_circle:|
+|[ALL-H3-CC](https://libre.computer/products/all-h3-cc/)*|:orange_circle:|
 
 *\* There are H2+, H3 and H5 SoC versions*
 
@@ -56,7 +56,6 @@ Site: [https://www.friendlyelec.com](https://www.friendlyelec.com)
 |[NanoPi R1](https://www.friendlyelec.com/index.php?route=product/product&path=69&product_id=248)|:orange_circle:|
 |[NanoPi R1S](https://www.friendlyelec.com/index.php?route=product/product&path=69&product_id=274)|:orange_circle:|
 |[ZeroPi](https://www.friendlyelec.com/index.php?route=product/product&path=69&product_id=266)|:orange_circle:|
-|[name]()|:orange_circle:|
 
 ### Banana Pi
 
